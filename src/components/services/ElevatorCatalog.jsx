@@ -79,7 +79,7 @@ export default function ElevatorCatalog() {
               <Reveal key={item.id} delay={index * 70} className="h-full">
                 <div
                   id={item.id}
-                  className="scroll-mt-28 h-full p-7 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:border-amber-500/60 hover:shadow-xl hover:shadow-slate-900/10 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+                  className="scroll-mt-28 h-full p-7 rounded-2xl bg-white border border-slate-200/80 shadow-md shadow-slate-900/5 hover:border-amber-500/60 hover:shadow-xl hover:shadow-slate-900/10 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
                 >
                   <div className="space-y-4">
                     <div className="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center">
@@ -96,10 +96,10 @@ export default function ElevatorCatalog() {
                   <Link
                     to="/contact"
                     state={{ subject: `Quote request: ${item.title}` }}
-                    className="inline-flex items-center gap-1.5 mt-6 text-sm font-semibold text-amber-600 hover:text-amber-500 transition-colors"
+                    className="group inline-flex items-center gap-1.5 mt-6 text-sm font-semibold text-amber-600 hover:text-amber-500 transition-colors"
                   >
                     Request Quote
-                    <ArrowRight className="w-4 h-4" />
+                    <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
                   </Link>
                 </div>
               </Reveal>

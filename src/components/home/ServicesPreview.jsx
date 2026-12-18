@@ -41,10 +41,10 @@ export default function ServicesPreview() {
           </div>
           <Link
             to="/services"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-slate-900 hover:text-amber-600 transition-colors"
+            className="group inline-flex items-center gap-2 text-sm font-semibold text-slate-900 hover:text-amber-600 transition-colors"
           >
             View all services
-            <ArrowRight className="w-4 h-4" />
+            <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
           </Link>
         </Reveal>
 
@@ -55,7 +55,7 @@ export default function ServicesPreview() {
               <Reveal key={service.title} delay={index * 90} className="h-full">
                 <Link
                   to={service.to}
-                  className="group h-full p-7 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-sm hover:bg-slate-950 hover:border-slate-900 hover:shadow-2xl hover:shadow-slate-950/15 hover:-translate-y-1.5 active:scale-[0.99] transition-all duration-300 flex flex-col justify-between"
+                  className="group h-full p-7 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-md shadow-slate-950/5 hover:bg-slate-950 hover:border-slate-900 hover:shadow-2xl hover:shadow-slate-950/15 hover:-translate-y-1.5 active:scale-[0.99] transition-all duration-300 flex flex-col justify-between"
                 >
                   <div className="space-y-5">
                     <div className="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-600 group-hover:bg-amber-500 group-hover:text-slate-950 flex items-center justify-center transition-colors duration-300">

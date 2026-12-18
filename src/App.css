@@ -1,22 +1,24 @@
-@layer base {
-  html {
-    scroll-behavior: smooth;
-    -webkit-tap-highlight-color: transparent;
-  }
+@import "tailwindcss";
 
-  body {
-    overflow-x: hidden;
-  }
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
 }
 
-/* Scroll-triggered reveal utilities */
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  overflow-x: hidden;
+}
+
 .reveal-base {
   opacity: 0;
   transform: translateY(18px);
   transition:
     opacity 650ms cubic-bezier(0.22, 1, 0.36, 1),
     transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: opacity, transform;
 }
 
 .reveal-visible {
